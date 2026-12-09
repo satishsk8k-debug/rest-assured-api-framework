@@ -1,0 +1,24 @@
+# Maven
+target/
+**/target/
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+# OS
+.DS_Store
+Thumbs.db
+# Logs and reports
+*.log
+logs/
+test-output/
+allure-results/
+allure-report/
+# Secrets / local overrides
+.env
+*.local.properties
+src/test/resources/config/local.properties
+.allure/
