@@ -1,0 +1,2 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="REST Assured API Suite"><test name="Account and Product API Tests"><classes><class name="com.satish.tests.AccountProductApiTest"/></classes></test></suite>
